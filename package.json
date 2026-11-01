@@ -1,0 +1,21 @@
+{
+  "name": "@estate/hephaestos",
+  "version": "0.1.0",
+  "description": "Hephaestos (Ήφαιστος) — modular, deep-linked retrospective plugin. Assembles a repo+live-state retrospective from git/audit/live providers and writes a deep-linkable report (each section/rule a stable hephaestos:// id).",
+  "type": "module",
+  "bin": {
+    "hephaestos": "hephaestos.mjs"
+  },
+  "scripts": {
+    "hephaestos": "bun hephaestos.mjs",
+    "hephaestos:live": "bun hephaestos.mjs --live",
+    "test": "bun test"
+  },
+  "files": [
+    "hephaestos.mjs",
+    "deeplinks.js",
+    "providers/"
+  ],
+  "license": "UNLICENSED",
+  "private": true
+}
